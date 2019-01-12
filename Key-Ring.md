@@ -8,5 +8,5 @@
 
 The key ring is a useful tool that can store up to 9 keys, making key management easier. The key ring can toggle any lock with an ID matching any of the keys stored in it.
 ## Obtaining
-The key ring can be crafted from any kind of iron nuggets.  
+The key ring can be crafted from any kind of iron nugget.  
 ![](https://i.imgur.com/PBdoyrE.png)

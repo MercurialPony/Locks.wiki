@@ -7,5 +7,5 @@
 
 A key blank is used exclusively as a crafting ingredient for creating new keys.
 ## Obtaining
-A key blank can be crafted with any kind of iron material.  
+A key blank can be crafted with any kind of iron ingot.  
 ![](https://i.imgur.com/b7H4TJv.png)

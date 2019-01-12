@@ -2,7 +2,7 @@
 > This wiki is currently under construction.  
 If you find any mistakes or have any suggestions, please report them to the author of the mod, [Melonslise](https://github.com/Melonslise).
 
-> The excellent resource pack and mod used in the previews is [Conquest Reforged] (https://minecraft.curseforge.com/projects/conquest-reforged).
+> The excellent resource pack and mod used in the previews is [Conquest Reforged](https://minecraft.curseforge.com/projects/conquest-reforged).
 
 Locks is a small, but unique Minecraft mod that introduces flexible and universal locks which can be dynamically attached to potentially any amount and kind of blocks, a fun lock picking mechanic as well as lots of other little, but useful tools and utilities.
 

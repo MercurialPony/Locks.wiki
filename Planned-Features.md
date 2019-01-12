@@ -1,2 +1,3 @@
 * Better dynamic lock positioning
 * Block machines from using locked blocks
+* Generate other locked blocks (like doors)

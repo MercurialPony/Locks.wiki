@@ -1,0 +1,14 @@
+## 2.0
+* Completely rewrote the mod from scratch
+* Locks can now be placed on any amount and kind of blocks
+* Added lock, key blank and key ring
+* Added a dynamic lock model/renderer
+* Added a simple CUI, indicating where a lock will be placed
+* Added a comprehensive configuration, which can be changed in-game
+* Added lock generation
+* Overhauled the lock picking GUI, making it smoother, easier and less cluttered
+* Added more sounds
+* Added recipes
+* Shrunk packets, improving network usage
+## 1.0
+* First public release

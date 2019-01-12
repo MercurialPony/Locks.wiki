@@ -1,0 +1,11 @@
+![](https://i.imgur.com/9clNwVX.png)
+***
+|Lock||
+|-|-|
+|Stackable|No|
+|Item ID|`locks:lock`|
+
+The lock can be used to lock any amount and kind of blocks, all specified in the mod's configuration menu. Locked blocks cannot be used by players in their locked state. A [[Key]] with a matching ID can be used to toggle the lock's state, while a [[Lock Pick]] can be used to force the lock open. A lock can be removed by either breaking one of the blocks or sneak-right-clicking one of the blocks while in an unlocked state, which can be disabled in the mod's configuration menu.
+
+## Obtaining
+Currently locks cannot be obtained from crafting. However it's still possible to obtain locks in survival. If enabled in the mod's configuration menu, all chests in the world will generate with locks attached, which can then be removed.

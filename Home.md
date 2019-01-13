@@ -1,6 +1,5 @@
 ![](http://i.imgur.com/M8Np4IB.png)
-> This wiki is currently under construction.  
-If you find any mistakes or have any suggestions, please report them to the author of the mod, [Melonslise](https://github.com/Melonslise).
+> If you find any mistakes or have any suggestions, please report them to the author of the mod, [Melonslise](https://github.com/Melonslise).
 
 > The excellent resource pack and mod used in the previews is [Conquest Reforged](https://minecraft.curseforge.com/projects/conquest-reforged).
 

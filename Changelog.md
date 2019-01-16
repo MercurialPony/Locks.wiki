@@ -1,3 +1,6 @@
+## 2.1
+* Added an option to make locked blocks unbreakable
+* Added a small hint to the lock picking GUI upon successfully opening the lock.
 ## 2.0
 * Completely rewrote the mod from scratch
 * Locks can now be placed on any amount and kind of blocks

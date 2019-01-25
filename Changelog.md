@@ -1,3 +1,5 @@
+## 2.2
+* Fixed incorrect lock generation on double chests
 ## 2.1
 * Added an option to make locked blocks unbreakable
 * Added a small hint to the lock picking GUI upon successfully opening the lock.

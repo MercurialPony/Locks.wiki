@@ -1,3 +1,5 @@
+## 2.2.1
+* Fixed locks able to be removed with certain mods
 ## 2.2
 * Fixed incorrect lock generation on double chests
 ## 2.1

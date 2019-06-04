@@ -6,7 +6,7 @@
 |Item ID|`locks:lock`|
 
 ## Obtaining
-Currently locks cannot be obtained from crafting. However, it's still possible to obtain locks in survival. If enabled in the mod's configuration menu all chests in the world will generate with locks attached which can then be removed.
+Currently locks cannot be obtained from crafting. However, it's still possible to obtain locks in survival. If enabled in the mod's configuration menu all chests in the world will generate with locks attached which can then be picked and removed.
 ## Usage
 ### Placement
 It is possible to lock **multiple blocks of any kind** by selecting two corners of the area you want locked forming a sort of cuboid. A visual interface will appear to help after the first corner has been selected. **Blocks from other mods** can also be locked which can be specified in the mod's configuration menu.

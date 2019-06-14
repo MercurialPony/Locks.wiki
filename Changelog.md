@@ -1,3 +1,10 @@
+## 2.3
+* Locks and keys now use ints instead of UUIDs
+* Shrunk packets even more so even less bandwidth is used
+* Fixed bugs, notably key ring
+* Added config options for random lock generation
+* Some issues because of new version, to be fixed
+* Probably something else I forgot
 ## 2.2.1
 * Fixed locks able to be removed with certain mods
 ## 2.2

@@ -1,5 +1,5 @@
 ## 2.3
-* Locks and keys now use ints instead of UUIDs
+* Locks and keys use ints instead of UUIDs
 * Shrunk packets even more so even less bandwidth is used
 * Fixed bugs, notably key ring
 * Added config options for random lock generation

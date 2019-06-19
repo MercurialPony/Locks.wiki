@@ -1,6 +1,7 @@
+## 2.3.1.1
+* Added Chinese localization
 ## 2.3.1
 * Fixed a minor sound issue when successfully picking a lock
-* Added Chinese localization
 ## 2.3
 * Locks and keys use ints instead of UUIDs
 * Shrunk packets even more so even less bandwidth is used

@@ -1,3 +1,26 @@
+## 2.4
+* Major code rework
+* Lock length and lock pick strength are now stored in the item's nbt and can be changed in-game
+* Added prettier and more detailed tooltips to locks, lock picks and keys
+* Made the lock selection CUI turn red if the lock cannot be placed
+* Locks with the same ID now generate the same combinations for the same length and the combination is no longer written to nbt
+* Locks can now be saved and loaded via structure blocks
+* Added config option to randomize locks upon loading from a structure block
+* Added config option to configure the percentage of generated locks
+* Added config option to display text feedback for hearing impaired users
+* Added regular expression support to the lockable blocks config option allowing for wildcard values
+* Split configs into common and server
+* Added more possible rotations to locks placed on top and bottom of blocks
+* Minor optimizations to lock generation
+* Optimized lock rendering by checking if they are in view and in range to render and by caching their state
+* Added a shaking effect when placing a lock and trying to use a locked block
+* Made lock picking GUI much smoother and made the lock pick move faster
+* Fixed tags
+* Fixed locks not dropping when breaking locked blocks
+* Fixed locks jittering at big x and z coords
+* Fixed locks ligting flickering
+* Fixed wrong packet data being sent and reduced the amount of packets
+* Added polish translation
 ## 2.3.1.1
 * Added Chinese localization
 ## 2.3.1

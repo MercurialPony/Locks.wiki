@@ -1,3 +1,12 @@
+## 2.5.1
+* Fixed error on dedicated server
+## 2.5
+* Added new config options for default lock length and default lock pick strength. This allows to control the values of each new item, while still allowing for editing their nbt individually
+* Split off the "deaf mode" feature into a separate client config
+* Updated config to include shulker boxes as a lockable block
+* Improved lock and lock pick tooltips to show the default value if their nbt is missing
+* Optimized rendering further
+* Fixed a critical crash with optifine
 ## 2.4
 * Major code rework
 * Lock length and lock pick strength are now stored in the item's nbt and can be changed in-game

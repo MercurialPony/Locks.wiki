@@ -1,3 +1,8 @@
+## 2.5.2
+* Fixed crash when searching for key ring
+* Improved and cleaned up code
+* Migrated to mixin
+* Fixed broken jar manifest
 ## 2.5.1
 * Fixed error on dedicated server
 ## 2.5
